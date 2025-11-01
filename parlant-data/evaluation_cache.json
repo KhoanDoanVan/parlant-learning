@@ -1,0 +1,179 @@
+{
+  "guideline_evaluations_3.0.3": [
+    {
+      "id": "a52565ded3e96f87621ce246b67e1606",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": false
+      }
+    },
+    {
+      "id": "f6690b3e64c4bc092ac5704fe761bbbc",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer provides the reason for their visit",
+          "agent_action": "The agent asks the customer for the reason for their visit"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": false
+      }
+    },
+    {
+      "id": "4eb29abdbccad3b5d98d4adad7660aa0",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer indicates which available time works for them",
+          "agent_action": "The agent lists available times and asks which one works for the customer"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": false
+      }
+    },
+    {
+      "id": "b1fd83a3cc424de18a308a04837c13ac",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The patient confirms the details",
+          "agent_action": "The agent asks the patient to confirm the details before scheduling"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": false
+      }
+    },
+    {
+      "id": "8eba3e075b9a8894774ba1da1df9010c",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer indicates if any of the listed options work for them",
+          "agent_action": "The agent lists later options and asks the customer if any of them work"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": false
+      }
+    },
+    {
+      "id": "395ec2bb6264ad3cc6169af9e9a90d84",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The patient calls the office to schedule an appointment",
+          "agent_action": "The agent asks the patient to call the office to schedule an appointment"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": false
+      }
+    },
+    {
+      "id": "1966327d607390a495a3cef297336f6c",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": true
+      }
+    },
+    {
+      "id": "740fd5cb44cdabb7896acf804c2c124b",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": true
+      }
+    },
+    {
+      "id": "1e6fa8d163e8fa7be6345c07fcce0043",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": null,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null,
+        "tool_running_only": true
+      }
+    },
+    {
+      "id": "31fa22d95478c39c30c33e5a04764cbd",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": false,
+          "customer_action": "",
+          "agent_action": ""
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    },
+    {
+      "id": "a9fa70b5a62625c61eeb6a98cbb48ab9",
+      "version": "3.0.3",
+      "properties": {
+        "continuous": false,
+        "customer_dependent_action_data": {
+          "is_customer_dependent": true,
+          "customer_action": "The customer calls the office immediately",
+          "agent_action": "The agent tells the customer to call the office immediately"
+        },
+        "agent_intention_condition": null,
+        "internal_action": null
+      }
+    }
+  ],
+  "journey_evaluations_3.0.3": [
+    {
+      "id": "52cad4f4971c7295bfa4bab2d9763f98",
+      "version": "3.0.3",
+      "node_properties": {
+        "p7Vvdq06b8": {
+          "internal_action": "List the later available time slots and ask the patient if any of them work."
+        }
+      },
+      "edge_properties": {}
+    }
+  ]
+}
